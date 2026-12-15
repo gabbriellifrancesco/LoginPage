@@ -1,0 +1,45 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoginPage</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/styles.css">
+
+</head>
+
+<body>
+    <div class="row div1">
+        <div class="col-sm-6 col-md-7 p-4 bg-primary d-none d-sm-block">
+            <h1>Hi guys</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates aspernatur quod ad earum deserunt ut
+                voluptatem, expedita, incidunt corporis accusamus dolores optio perferendis omnis laboriosam harum
+                tempore. Inventore, et quidem?</p>
+        </div>
+
+        <div class="col-sm-6 col-md-5 p-5 bg-white">
+            <h1>Login</h1>
+            <p>Don't Have An Account?<a>Create Your Account</a>, Takes A Few Minutes</p>
+            <h6>Username</h6>
+            <div id="divResult" class="d-none">
+                <p id="pResult">aa</p>
+            </div>
+            <form action="">
+                <input type="text" id="username">
+            </form>
+            <h6>Password</h6>
+            <form action="">
+                <input type="password" id="password">
+                <i onclick="occhio()" class="bi bi-eye" id="occhio"></i>
+                
+            </form>
+            <button type="button" class="btn btn-primary" onclick="login()">Login</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
